@@ -1,0 +1,37 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# AI Studio / Gemini sandbox & web preview artifacts (exclude from ROS 2 GitHub repo)
+.aistudio/
+.playwright-cli/
+public/assets/aistudio/
+node_modules/
+dist/
+bun.lock
+package.json
+package-lock.json
+vite.config.ts
+tsconfig.json
+tsconfig.tsbuildinfo
+eslint.config.js
+metadata.json
+index.html
+src/App.tsx
+src/main.tsx
+src/index.css
+src/components/
+src/sim/
+
+# IDE & OS
+.vscode/
+.DS_Store
+*.swp
